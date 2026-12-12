@@ -1,0 +1,12 @@
+# ------------------------------------------------------------------
+# Public GitHub repository contents
+# ------------------------------------------------------------------
+# Only the generated static site (/docs), this .gitignore, and README.md
+# should ever be committed. The local PHP/MySQL app, admin panel,
+# database dump, uploads and build scripts stay private on this machine.
+# ------------------------------------------------------------------
+
+/*
+!/docs/
+!/README.md
+!/.gitignore

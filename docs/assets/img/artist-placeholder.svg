@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1125" viewBox="0 0 900 1125" role="img" aria-label="Artist portrait placeholder">
+    <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#1b1b1f"/>
+            <stop offset="1" stop-color="#0e0e11"/>
+        </linearGradient>
+        <radialGradient id="halo" cx="0.5" cy="0.4" r="0.45">
+            <stop offset="0" stop-color="#d4af37" stop-opacity="0.18"/>
+            <stop offset="1" stop-color="#d4af37" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="lines" width="54" height="54" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+            <line x1="0" y1="0" x2="0" y2="54" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+        </pattern>
+    </defs>
+
+    <rect width="900" height="1125" fill="url(#bg)"/>
+    <rect width="900" height="1125" fill="url(#lines)"/>
+    <rect width="900" height="1125" fill="url(#halo)"/>
+
+    <circle cx="450" cy="445" r="250" fill="none" stroke="#d4af37" stroke-opacity="0.25" stroke-width="1.5"/>
+    <circle cx="450" cy="445" r="195" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+
+    <g fill="#26262b" stroke="#d4af37" stroke-opacity="0.35" stroke-width="1.5">
+        <circle cx="450" cy="395" r="122"/>
+        <path d="M185 1010c22-208 126-318 265-318s243 110 265 318Z"/>
+    </g>
+
+    <path d="M327 400c22-82 92-132 168-116 55 12 94 56 100 112-44-30-85-45-135-45-49 0-89 17-133 49Z"
+          fill="#161619" fill-opacity="0.65"/>
+
+    <g fill="none" stroke="#d4af37" stroke-opacity="0.6" stroke-width="1.5" stroke-linecap="round">
+        <path d="M186 930h528"/>
+        <path d="M186 954h120"/>
+        <path d="M714 954h-90"/>
+    </g>
+
+    <text x="450" y="1050" text-anchor="middle" fill="#b5ad9e"
+          font-family="Georgia, 'Times New Roman', serif" font-size="24"
+          letter-spacing="8">PORTRAIT</text>
+</svg>

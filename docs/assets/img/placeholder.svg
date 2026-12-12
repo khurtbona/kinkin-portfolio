@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-label="Artwork preview placeholder">
+    <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#1b1b1f"/>
+            <stop offset="1" stop-color="#0e0e11"/>
+        </linearGradient>
+        <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+            <line x1="0" y1="0" x2="0" y2="64" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+        </pattern>
+        <radialGradient id="glow" cx="0.5" cy="0.38" r="0.55">
+            <stop offset="0" stop-color="#d4af37" stop-opacity="0.12"/>
+            <stop offset="1" stop-color="#d4af37" stop-opacity="0"/>
+        </radialGradient>
+    </defs>
+
+    <rect width="1200" height="1500" fill="url(#bg)"/>
+    <rect width="1200" height="1500" fill="url(#grid)"/>
+    <rect width="1200" height="1500" fill="url(#glow)"/>
+
+    <g fill="none" stroke="#d4af37" stroke-opacity="0.5" stroke-width="2">
+        <rect x="285" y="390" width="630" height="700" rx="12"/>
+        <circle cx="710" cy="575" r="58"/>
+        <path d="M355 955l172-214 122 142 92-98 104 170"/>
+        <path d="M285 1020h630" stroke-opacity="0.25"/>
+    </g>
+
+    <g fill="#d4af37" fill-opacity="0.55">
+        <circle cx="375" cy="480" r="5"/>
+        <circle cx="825" cy="480" r="5"/>
+    </g>
+
+    <text x="600" y="1205" text-anchor="middle" fill="#b5ad9e"
+          font-family="Georgia, 'Times New Roman', serif" font-size="30"
+          letter-spacing="9">ARTWORK PREVIEW</text>
+</svg>
